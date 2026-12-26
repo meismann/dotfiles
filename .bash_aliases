@@ -27,6 +27,7 @@ alias z='cd ~/Zettelkasten'
 # Git aliases no autocompletable
 # (adding them here if possible, saves shell startup time)
 alias grc='git rebase --continue'
+alias ga='git add'
 alias gaa='git add -A'
 # list branches sorted by last modified
 alias gbl="git for-each-ref --sort='-authordate' --format='%(authordate)%09%(objectname:short)%09%(refname)' refs/heads | sed -e 's-refs/heads/--'"
@@ -35,6 +36,7 @@ alias gbg='git bisect good'
 alias gbk='git bisect skip'
 alias gbr='git bisect reset'
 alias gbs='git bisect start'
+alias ghp='git help'
 alias gs='git status -s'
 alias gta='git stash apply'
 alias gtp='git stash pop'
